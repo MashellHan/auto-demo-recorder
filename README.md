@@ -1,5 +1,7 @@
 # auto-demo-recorder
 
+English | [简体中文](./README.zh-CN.md)
+
 On-demand terminal & browser demo recording + AI annotation CLI tool, callable by agents or humans.
 
 ## Features
